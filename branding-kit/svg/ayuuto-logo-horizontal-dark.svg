@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ayuuto Horizontal Logo">
+  <title>Ayuuto — Community Rotating Savings</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap');
+      .wordmark-primary {
+        font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif;
+        font-weight: 700;
+        font-size: 136px;
+        letter-spacing: -3px;
+        fill: #FFFFFF;
+      }
+      .wordmark-accent { fill: #418FDE; }
+      .wordmark-sub {
+        font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif;
+        font-weight: 500;
+        font-size: 25px;
+        letter-spacing: 4px;
+        fill: #8EC3F8;
+      }
+    </style>
+  </defs>
+  <g transform="translate(40, 40)">
+    <rect x="0" y="0" width="240" height="240" rx="56" fill="#418FDE"/>
+    <rect x="6" y="6" width="228" height="228" rx="50" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity="0.92"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="11.50" stroke-linecap="round">
+    <path d="M 139.85 50.79 A 72.00 72.00 0 0 1 179.69 79.74"/>
+    <path d="M 191.96 117.49 A 72.00 72.00 0 0 1 176.74 164.33"/>
+    <path d="M 144.63 187.66 A 72.00 72.00 0 0 1 95.37 187.66"/>
+    <path d="M 63.26 164.33 A 72.00 72.00 0 0 1 48.04 117.49"/>
+    <path d="M 60.31 79.74 A 72.00 72.00 0 0 1 100.15 50.79"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="120.00" cy="48.00" r="8.00"/>
+    <circle cx="188.48" cy="97.75" r="8.00"/>
+    <circle cx="162.32" cy="178.25" r="8.00"/>
+    <circle cx="77.68" cy="178.25" r="8.00"/>
+    <circle cx="51.52" cy="97.75" r="8.00"/>
+    <polygon points="120.00,82.00 128.53,108.26 156.14,108.26 133.80,124.49 142.34,150.74 120.00,134.51 97.66,150.74 106.20,124.49 83.86,108.26 111.47,108.26"/>
+  </g>
+  </g>
+  <text x="324" y="180" class="wordmark-primary">Ayuut<tspan class="wordmark-accent">o</tspan></text>
+  <text x="330" y="234" class="wordmark-sub">COMMUNITY SAVINGS CIRCLE</text>
+</svg>

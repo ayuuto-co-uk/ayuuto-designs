@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" role="img" aria-label="Ayuuto Wordmark">
+  <title>Ayuuto Wordmark</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap');
+      .wm {
+        font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif;
+        font-weight: 700;
+        font-size: 132px;
+        letter-spacing: -3px;
+        fill: #0B1F3A;
+      }
+      .accent { fill: #418FDE; }
+      @media (prefers-color-scheme: dark) {
+        .wm { fill: #FFFFFF; }
+      }
+    </style>
+  </defs>
+  <text x="32" y="136" class="wm">Ayuut<tspan class="accent">o</tspan></text>
+  <polygon fill="#418FDE" points="596.00,34.00 600.04,46.44 613.12,46.44 602.54,54.12 606.58,66.56 596.00,58.88 585.42,66.56 589.46,54.12 578.88,46.44 591.96,46.44"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Ayuuto Favicon">
+  <title>Ayuuto Favicon</title>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#418FDE" stroke="#FFFFFF" stroke-width="3"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="4.00" stroke-linecap="round">
+    <path d="M 37.65 12.29 A 20.50 20.50 0 0 1 49.00 20.54"/>
+    <path d="M 52.49 31.28 A 20.50 20.50 0 0 1 48.15 44.62"/>
+    <path d="M 39.01 51.26 A 20.50 20.50 0 0 1 24.99 51.26"/>
+    <path d="M 15.85 44.62 A 20.50 20.50 0 0 1 11.51 31.28"/>
+    <path d="M 15.00 20.54 A 20.50 20.50 0 0 1 26.35 12.29"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="32.00" cy="11.50" r="2.50"/>
+    <circle cx="51.50" cy="25.67" r="2.50"/>
+    <circle cx="44.05" cy="48.58" r="2.50"/>
+    <circle cx="19.95" cy="48.58" r="2.50"/>
+    <circle cx="12.50" cy="25.67" r="2.50"/>
+    <polygon points="32.00,20.00 34.69,28.29 43.41,28.29 36.36,33.42 39.05,41.71 32.00,36.58 24.95,41.71 27.64,33.42 20.59,28.29 29.31,28.29"/>
+  </g>
+</svg>

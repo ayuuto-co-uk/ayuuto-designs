@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512" role="img" aria-label="Ayuuto Full-Bleed App Icon">
+  <title>Ayuuto App Store Icon</title>
+  <rect width="512" height="512" fill="#418FDE"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="25.00" stroke-linecap="round">
+    <path d="M 297.90 109.89 A 152.00 152.00 0 0 1 382.01 171.00"/>
+    <path d="M 407.91 250.70 A 152.00 152.00 0 0 1 375.78 349.58"/>
+    <path d="M 307.99 398.83 A 152.00 152.00 0 0 1 204.01 398.83"/>
+    <path d="M 136.22 349.58 A 152.00 152.00 0 0 1 104.09 250.70"/>
+    <path d="M 129.99 171.00 A 152.00 152.00 0 0 1 214.10 109.89"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="256.00" cy="104.00" r="16.50"/>
+    <circle cx="400.56" cy="209.03" r="16.50"/>
+    <circle cx="345.34" cy="378.97" r="16.50"/>
+    <circle cx="166.66" cy="378.97" r="16.50"/>
+    <circle cx="111.44" cy="209.03" r="16.50"/>
+    <polygon points="256.00,176.00 273.96,231.28 332.08,231.28 285.06,265.44 303.02,320.72 256.00,286.56 208.98,320.72 226.94,265.44 179.92,231.28 238.04,231.28"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Ayuuto Stacked Logo">
+  <title>Ayuuto Stacked Logo</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap');
+      .wordmark-primary {
+        font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif;
+        font-weight: 700;
+        font-size: 124px;
+        letter-spacing: -3px;
+        fill: #0B1F3A;
+        text-anchor: middle;
+      }
+      .wordmark-accent { fill: #418FDE; }
+      .wordmark-sub {
+        font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif;
+        font-weight: 500;
+        font-size: 23px;
+        letter-spacing: 4px;
+        fill: #1B5EA8;
+        text-anchor: middle;
+      }
+      @media (prefers-color-scheme: dark) {
+        .wordmark-primary { fill: #FFFFFF; }
+        .wordmark-sub { fill: #8EC3F8; }
+      }
+    </style>
+  </defs>
+  <g transform="translate(250, 110)">
+    <rect x="0" y="0" width="300" height="300" rx="70" fill="#418FDE"/>
+    <rect x="8" y="8" width="284" height="284" rx="62" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-opacity="0.92"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="14.50" stroke-linecap="round">
+    <path d="M 174.81 63.49 A 90.00 90.00 0 0 1 224.61 99.67"/>
+    <path d="M 239.95 146.86 A 90.00 90.00 0 0 1 220.92 205.41"/>
+    <path d="M 180.78 234.57 A 90.00 90.00 0 0 1 119.22 234.57"/>
+    <path d="M 79.08 205.41 A 90.00 90.00 0 0 1 60.05 146.86"/>
+    <path d="M 75.39 99.67 A 90.00 90.00 0 0 1 125.19 63.49"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="150.00" cy="60.00" r="10.00"/>
+    <circle cx="235.60" cy="122.19" r="10.00"/>
+    <circle cx="202.90" cy="222.81" r="10.00"/>
+    <circle cx="97.10" cy="222.81" r="10.00"/>
+    <circle cx="64.40" cy="122.19" r="10.00"/>
+    <polygon points="150.00,102.00 160.78,135.17 195.65,135.17 167.44,155.67 178.21,188.83 150.00,168.33 121.79,188.83 132.56,155.67 104.35,135.17 139.22,135.17"/>
+  </g>
+  </g>
+  <text x="400" y="555" class="wordmark-primary">Ayuut<tspan class="wordmark-accent">o</tspan></text>
+  <text x="400" y="615" class="wordmark-sub">COMMUNITY SAVINGS CIRCLE</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ayuuto Emblem">
+  <title>Ayuuto Symbol</title>
+  <defs>
+    <style>
+      .badge-fill { fill: #418FDE; }
+      .badge-ring { stroke: #FFFFFF; }
+      @media (prefers-color-scheme: light) {
+        .badge-ring { stroke: #FFFFFF; }
+      }
+    </style>
+  </defs>
+  <circle cx="256" cy="256" r="196" class="badge-fill"/>
+  <circle cx="256" cy="256" r="186" fill="none" class="badge-ring" stroke-width="8" stroke-opacity="0.92"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="20.00" stroke-linecap="round">
+    <path d="M 290.73 134.88 A 126.00 126.00 0 0 1 360.46 185.54"/>
+    <path d="M 381.92 251.60 A 126.00 126.00 0 0 1 355.29 333.57"/>
+    <path d="M 299.09 374.40 A 126.00 126.00 0 0 1 212.91 374.40"/>
+    <path d="M 156.71 333.57 A 126.00 126.00 0 0 1 130.08 251.60"/>
+    <path d="M 151.54 185.54 A 126.00 126.00 0 0 1 221.27 134.88"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="256.00" cy="130.00" r="14.00"/>
+    <circle cx="375.83" cy="217.06" r="14.00"/>
+    <circle cx="330.06" cy="357.94" r="14.00"/>
+    <circle cx="181.94" cy="357.94" r="14.00"/>
+    <circle cx="136.17" cy="217.06" r="14.00"/>
+    <polygon points="256.00,188.00 271.27,234.99 320.67,234.99 280.70,264.03 295.97,311.01 256.00,281.97 216.03,311.01 231.30,264.03 191.33,234.99 240.73,234.99"/>
+  </g>
+</svg>

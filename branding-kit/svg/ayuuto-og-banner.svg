@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Ayuuto Social Share Banner">
+  <title>Ayuuto — Trusted Community Savings</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap');
+      .title { font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif; font-weight: 700; font-size: 112px; letter-spacing: -2.5px; fill: #FFFFFF; }
+      .tagline { font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif; font-weight: 500; font-size: 32px; fill: #EAF3FC; }
+      .pill { font-family: 'Space Grotesk', 'Google Sans', 'URW Gothic', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 3px; fill: #418FDE; }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="#418FDE"/>
+  <circle cx="985" cy="315" r="340" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.14"/>
+  <circle cx="985" cy="315" r="245" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.22"/>
+  <rect x="32" y="32" width="1136" height="566" rx="32" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.35"/>
+
+  <rect x="92" y="132" width="280" height="46" rx="23" fill="#FFFFFF"/>
+  <text x="232" y="162" text-anchor="middle" class="pill">HAGBAD • ROSCA</text>
+
+  <text x="92" y="308" class="title">Ayuuto</text>
+  <text x="92" y="382" class="tagline">Interest-free rotating savings &amp; credit,</text>
+  <text x="92" y="428" class="tagline">powered by community trust.</text>
+
+  <g transform="translate(815, 145)">
+    <circle cx="170" cy="170" r="156" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="6"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17.00" stroke-linecap="round">
+    <path d="M 199.77 66.18 A 108.00 108.00 0 0 1 259.54 109.61"/>
+    <path d="M 277.93 166.23 A 108.00 108.00 0 0 1 255.11 236.49"/>
+    <path d="M 206.94 271.49 A 108.00 108.00 0 0 1 133.06 271.49"/>
+    <path d="M 84.89 236.49 A 108.00 108.00 0 0 1 62.07 166.23"/>
+    <path d="M 80.46 109.61 A 108.00 108.00 0 0 1 140.23 66.18"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="170.00" cy="62.00" r="11.50"/>
+    <circle cx="272.71" cy="136.63" r="11.50"/>
+    <circle cx="233.48" cy="257.37" r="11.50"/>
+    <circle cx="106.52" cy="257.37" r="11.50"/>
+    <circle cx="67.29" cy="136.63" r="11.50"/>
+    <polygon points="170.00,112.00 183.02,152.08 225.16,152.08 191.07,176.85 204.09,216.92 170.00,192.15 135.91,216.92 148.93,176.85 114.84,152.08 156.98,152.08"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ayuuto Monochrome Somali Blue Symbol">
+  <title>Ayuuto Monochrome Somali Blue Symbol</title>
+  <g fill="none" stroke="#418FDE" stroke-width="26.00" stroke-linecap="round">
+    <path d="M 299.00 106.04 A 156.00 156.00 0 0 1 385.33 168.77"/>
+    <path d="M 411.90 250.56 A 156.00 156.00 0 0 1 378.93 352.04"/>
+    <path d="M 309.36 402.59 A 156.00 156.00 0 0 1 202.64 402.59"/>
+    <path d="M 133.07 352.04 A 156.00 156.00 0 0 1 100.10 250.56"/>
+    <path d="M 126.67 168.77 A 156.00 156.00 0 0 1 213.00 106.04"/>
+  </g>
+  <g fill="#418FDE">
+    <circle cx="256.00" cy="100.00" r="17.00"/>
+    <circle cx="404.36" cy="207.79" r="17.00"/>
+    <circle cx="347.69" cy="382.21" r="17.00"/>
+    <circle cx="164.31" cy="382.21" r="17.00"/>
+    <circle cx="107.64" cy="207.79" r="17.00"/>
+    <polygon points="256.00,174.00 274.41,230.66 333.99,230.66 285.79,265.68 304.20,322.34 256.00,287.32 207.80,322.34 226.21,265.68 178.01,230.66 237.59,230.66"/>
+  </g>
+</svg>

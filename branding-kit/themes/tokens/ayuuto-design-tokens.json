@@ -1,0 +1,49 @@
+{
+  "brand": {
+    "name": "Ayuuto",
+    "fontFamily": "Space Grotesk",
+    "googleFontsUrl": "https://fonts.google.com/specimen/Space+Grotesk",
+    "somaliSkyBlue": {
+      "$value": "#418FDE",
+      "$type": "color",
+      "description": "Official Somali Flag Sky Blue"
+    },
+    "pureWhite": {
+      "$value": "#FFFFFF",
+      "$type": "color",
+      "description": "Official Somali Flag White"
+    }
+  },
+  "light": {
+    "primary": "#418FDE",
+    "onPrimary": "#FFFFFF",
+    "primaryAccessibleText": "#1B5EA8",
+    "primaryContainer": "#EBF4FD",
+    "onPrimaryContainer": "#0B2545",
+    "background": "#FFFFFF",
+    "surface": "#F5F9FE",
+    "surfaceElevated": "#E8F1FC",
+    "textPrimary": "#0B1F3A",
+    "textSecondary": "#4A6382",
+    "border": "#D4E4F7",
+    "success": "#15803D",
+    "warning": "#B45309",
+    "error": "#DC2626"
+  },
+  "dark": {
+    "primary": "#418FDE",
+    "onPrimary": "#FFFFFF",
+    "primaryAccessibleText": "#73B3F2",
+    "primaryContainer": "#133458",
+    "onPrimaryContainer": "#D6E9FC",
+    "background": "#0B1622",
+    "surface": "#122234",
+    "surfaceElevated": "#1A2F46",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#A7C0DC",
+    "border": "#243B55",
+    "success": "#4ADE80",
+    "warning": "#FBBF24",
+    "error": "#F87171"
+  }
+}
